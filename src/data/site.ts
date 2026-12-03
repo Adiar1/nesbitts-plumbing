@@ -7,9 +7,9 @@ export const site = {
   /** Assumes the current year is 2026 → 22 years in business. */
   yearsInBusiness: 22,
   values: ['Attitude', 'Courage', 'Training'],
-  /** Shown on the homepage. Replace with the company's own wording any time. */
+  /** Company mission statement, shown on the homepage. */
   mission:
-    "Our mission is to keep water in-line for every home and business we serve across Western North Carolina: honest answers, fair prices, and work done right the first time by a crew that treats your property like its own.",
+    "To deliver high quality plumbing services that serve our communities' people, homes and businesses. We are committed to upholding the highest standards of integrity, craftsmanship and affordability, ensuring that every client feels valued, respected and confident in our work.",
 
   phone: '(828) 398-4700',
   phoneHref: 'tel:+18283984700',
